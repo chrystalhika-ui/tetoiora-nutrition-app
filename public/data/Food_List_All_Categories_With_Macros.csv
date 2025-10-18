@@ -1,0 +1,134 @@
+Category,Food Choice,Serving Size,Grams / Mls,Carbs (g),Protein (g),Fat (g)
+Grains,Wheat Bran Flakes,1/2 cup,18g,21,4,1
+Grains,"Bread (Whole Grain, <300kJ)",1 slice,28g,12,3.5,1
+Grains,Rolled Oats (Dry before cooking),1/3 cup,28g,16,5,3
+Grains,Wheat Biscuits,2 Biscuits,30g,20,4,0.5
+Grains,Brown Rice (Cooked),1/2 cup,90g,22,2.5,0.5
+Grains,Quinoa (Cooked),1/2 cup,85g,20,4,2
+Grains,Cracked Wheat (Bulgur-cooked),1/2 cup,70g,17,3,0.2
+Grains,Whole Meal Pasta,3/4 cup,75g,20,7,1
+Grains,Popcorn (Popped),1 cup,8g,11,1,1
+Protein - Meat and Poultry,Beef Flank,,100g,0,26,10
+Protein - Meat and Poultry,Beef mince (Lean),,100g,0,25,10
+Protein - Meat and Poultry,Chicken Breast (Fresh or Frozen),,100g,0,31,3.5
+Protein - Meat and Poultry,Chicken Breast (Canned White),,100g,0,25,2
+Protein - Meat and Poultry,Cold Cuts (97-98% Lean/Fat-Free),,80g,1,20,2
+Protein - Meat and Poultry,Turkey (White Breast),,100g,0,29,1
+Protein - Meat and Poultry,Veal,,100g,0,24,7
+Protein - Meat and Poultry,Pork,,100g,0,27,14
+Protein - Meat and Poultry,Lean Mutton Chop,,100g,0,22,7
+Protein - Meat and Poultry,Lean Lamb Chop,,100g,0,22,8
+Protein - Meat and Poultry,Lean Pork Chop,,100g,0,22,5
+Protein - Meat and Poultry,Venison,,100g,0,24,2
+Protein - Dairy / Other,Cheese (Cheddar),,60g,1,15,20
+Protein - Dairy / Other,Cheese Stick,,20g,0.5,4.5,6
+Protein - Dairy / Other,Parmesan Cheese,,30g,1,10,7
+Protein - Dairy / Other,Cottage Cheese,,120g,4,14,5
+Protein - Dairy / Other,Egg and Ham Roll,1 egg and 50g Ham,100g,1.5,15,8
+Protein - Dairy / Other,2 egg Omelette,2 eggs,100g,1,13,10
+Protein - Dairy / Other,Egg,1 egg,50g,0,6,5
+Protein - Dairy / Other,Hard-Boiled Egg,1 egg,50g,0,6,5
+Protein - Dairy / Other,Yoghurt (Greek),1/2 cup,120g,4,10,5
+Protein - Dairy / Other,Feta Cheese,,40g,2,7,6
+Protein - Dairy / Other,POSITRIM Protein Bars,1/4 of 60g bar,15g,0.5,5,2
+Protein - Dairy / Other,Musashi Bar,1/4 of 60g bar,15g,1.5,5,2.5
+Protein - Dairy / Other,NUTRIWAY All Plant Protein powder,1 scoop,30g,0,10,1
+Protein - Dairy / Other,XS Protein powder,1 scoop,30g,4,25,2
+Protein - Dairy / Other,XS Protein bar,1/2 of 30g bar,15g,1,5,2
+Protein - Dairy / Other,Milk,1 cup,250mls,12,8,5
+Protein - Dairy / Other,Soy Milk,1 cup,250mls,15,7,4
+Vegetables,Asparagus,5 (7cm spears),60g,3,1.5,0.1
+Vegetables,Bean Sprouts,1 cup,100g,1,3,0.1
+Vegetables,Broccoli,1 cup (chopped),90g,6,2.6,0.3
+Vegetables,Cabbage,1 cup (chopped),75g,5,1.3,0.1
+Vegetables,Carrots,1 cup (chopped),120g,12,1.2,0.3
+Vegetables,Cauliflower,1 cup (chopped),100g,5,2,0.3
+Vegetables,Celery,1 cup (chopped),100g,1,0.7,0.2
+Vegetables,Bok Choy,1 cup (chopped),75g,2,1.1,0.2
+Vegetables,Yellow Squash,1 cup (chopped),120g,3,1.3,0.2
+Vegetables,Beetroot (raw),1 (6cm dia.),100g,8,1.5,0.1
+Vegetables,Cucumber,1 cup (sliced),120g,4,0.8,0.1
+Vegetables,Kale,1 cup (chopped),67g,6,1.9,0.3
+Vegetables,Mushrooms,1 cup (sliced),70g,2,2.2,0.3
+Vegetables,Onion,1/2 cup (chopped),80g,6,0.8,0.1
+Vegetables,Capsicum (Red or Green),1 cup (chopped),150g,6,1.3,0.3
+Vegetables,Sauerkraut (drained),1 cup,150g,10,1.3,0.2
+Vegetables,Snowpeas,1 cup (whole),100g,3,2.6,0.2
+Vegetables,Spinach,2 cups (raw),60g,2,1.8,0.2
+Vegetables,"Spinach, Baby",2 cups (raw),60g,2,1.8,0.2
+Vegetables,String Beans,1 cup (chopped),125g,4,2,0.2
+Vegetables,Romaine Lettuce,2 cups (shredded),50g,2,1.2,0.2
+Vegetables,Lettuce Mix,2 cups,50g,1,0.5,0.1
+Vegetables,Mesculin Mix Greens,2 cups,60g,2,1,0.2
+Vegetables,Iceberg Lettuce,2 cups,50g,2,0.5,0.1
+Vegetables,Tomato,1 cup (chopped),180g,5,1.6,0.4
+Vegetables,Zucchini,1 cup (chopped),125g,3,1.5,0.3
+Vegetables,"Edamame (cooked, whole)",1 cup,150g,5,17,8
+Vegetables,Eggplant,1 cup (chopped),80g,5,0.8,0.2
+Vegetables,Zucchini/Courgette Noodles,1 cup,110g,3,1,0.2
+Vegetables,Watercress,1 cup,40g,1,0.8,0
+Vegetables,Brussels Sprouts,1 cup (chopped),90g,8,3,0.3
+Protein - Vegetarian,Tofu,,120g,2,13,7
+Protein - Vegetarian,Veggie Burger / Mince / Sausages,,100g,10,14,9
+Protein - Vegetarian,Tempeh,,100g,9,19,11
+Protein - Vegetarian,Lentils (Canned),1/2 cup,120g,20,4.5,0.2
+Protein - Vegetarian,Black Beans (Canned),1/2 cup,130g,22,7.5,0.3
+Protein - Vegetarian,Nutmeat,,100g,2,14,8
+Protein - Seafood,Bream,,100g,0,20,4
+Protein - Seafood,Whiting,,100g,0,20,2
+Protein - Seafood,Crab,,100g,1,19,1
+Protein - Seafood,Flathead,,100g,0,21,2
+Protein - Seafood,Barramundi,,100g,0,23,2
+Protein - Seafood,Lobster,,100g,1,19,1
+Protein - Seafood,Snapper,,100g,0,22,2
+Protein - Seafood,Perch,,100g,0,20,2
+Protein - Seafood,Salmon,,100g,0,20,13
+Protein - Seafood,Scallops,,100g,1,17,1
+Protein - Seafood,Squid,,100g,0,16,1.5
+Protein - Seafood,Oysters,,100g,0,9,2
+Protein - Seafood,Trout (Rainbow),,100g,0,21,6
+Protein - Seafood,"Tuna (Canned, In Water)",,100g,0,23,1
+Protein - Seafood,Tuna (Fresh or Frozen),,100g,0,24,2
+Protein - Seafood,Crayfish,,100g,0,19,1
+Protein - Seafood,Kina,,100g,3,9,4
+Protein - Seafood,"Herring, Sardines (In Water)",,100g,0,20,11
+Fruit,Apple,1 (6cm dia.),90g,12,0.3,0.2
+Fruit,Apricots (Fresh),2 pieces,70g,8,1,0.3
+Fruit,Banana,1/2 large,50g,10,0.6,0.2
+Fruit,Blackberries,1 cup,144g,6,2,0.5
+Fruit,Blueberries,3/4 cup,110g,13,1.1,0.5
+Fruit,Boysenberries,1 cup,140g,6,2,0.3
+Fruit,Rockmelon,1 cup,150g,13,1.2,0.2
+Fruit,Cherries,1 cup,100g,13,1.6,0.3
+Fruit,Kiwi Fruit,1 (6cm long),75g,8,0.8,0.4
+Fruit,Plums,2 pieces,90g,14,1.1,0.5
+Fruit,Grapefruit,1/2 small,125g,14,0.8,0.2
+Fruit,Honeydew Melon,1 cup,200g,14,1,0.2
+Fruit,Orange,1 small,80g,9,0.9,0.1
+Fruit,Paw Paw / Papaya,1 cup (cubed),100g,11,1.5,0.4
+Fruit,Peach,1 (6cm dia.),120g,12,1.2,0.3
+Fruit,Pear,1/2 small,70g,10,0.4,0.1
+Fruit,Passionfruit,2 small,50g,8,0.5,0.2
+Fruit,Pineapple,1/2 cup (cubed),80g,10,0.5,0.1
+Fruit,Dragonfruit,1/2 fruit,190g,11,1.1,0.2
+Fruit,Raspberries,1 cup,120g,7,1.5,0.8
+Fruit,Feijoa,2 small,100g,10,0.9,0.6
+Fruit,Strawberries,1 cup,150g,11,1,0.4
+Fruit,Mandarin,1 (6cm dia.),75g,9,0.6,0.2
+Fruit,Watermelon,1 cup,100g,11,0.9,0.2
+Fruit,Fig (Fresh),2 pieces,55g,8,0.7,0.3
+Miscellaneous,Lemon Juice,1 tbsp,15mls,1,0.1,0
+Miscellaneous,Fresh Herbs,1/4 cup,8g,1,0.5,0.1
+Miscellaneous,Mayonnaise,1 tbsp,15g,1,0,10
+Miscellaneous,Nutritional Yeast,1 tbsp,3g,2,3,0.5
+Miscellaneous,Bonito Flakes,2 tbsp,4g,0,3,0.2
+Miscellaneous,Ginger (Fresh),1 tsp,2g,0,0.1,0
+Miscellaneous,Nori (Seaweed),2 tbsp,3g,0,1,0.1
+Miscellaneous,Salsa,1 tbsp,15g,2,0.2,0
+Miscellaneous,Vinegar (Balsamic),2 tbsp,30ml,2,0.1,0
+Miscellaneous,Worcestershire Sauce,1 tsp,5ml,1,0,0
+Beverages,Coffee or Tea (Black),1 cup,250mls,0,0,0
+Beverages,Decaf Coffee (Black),1 cup,250mls,0,0,0
+Beverages,Plain Mineral Water,1 cup,250mls,0,0,0
+Beverages,Green Tea,250mls,250mls,0,0,0
+Beverages,Water,1 cup,250mls,0,0,0
